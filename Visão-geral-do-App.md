@@ -2,4 +2,4 @@ Como n√£o tenho muito conhecimento ainda do React-Native, Para conseguir experi√
 
 #imagens
 
-![img1](./assets/favicon.png)
+![img](https://github.com/rafaelarievilo/primeiro-app/blob/master/assets/favicon.png)
